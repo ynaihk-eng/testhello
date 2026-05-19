@@ -1,0 +1,19 @@
+{
+  "name": "hello-npx",
+  "version": "1.0.0",
+  "bin":{
+    "hello-npx": "./src/index.js"
+  },
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
